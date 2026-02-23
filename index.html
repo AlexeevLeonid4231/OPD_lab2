@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ЛР2 • ПВК и эксперты</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">ЛР2: ПВК для профессий</div>
+      <nav class="nav" id="main-nav">
+        <button class="nav-toggle" id="nav-toggle">≡</button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#home" data-link>Главная</a></li>
+          <li><a href="#pvk" data-link>ПВК</a></li>
+          <li><a href="#experts" data-link>Эксперты</a></li>
+          <li><a href="#professions" data-link>Профессии</a></li>
+          <li><a href="#evaluate" data-link>Оценка</a></li>
+          <li><a href="#results" data-link>Результаты</a></li>
+          <li><a href="report.html">Отчет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section id="home" data-section>
+      <h1>Лабораторная работа 2</h1>
+      <p>Определение профессионально важных качеств (ПВК) для выбранных профессий, экспертиза и согласование оценок.</p>
+      <div class="cards">
+        <div class="card"><h3>ПВК</h3><p>Общий список ПВК, редактирование при необходимости.</p><a data-link href="#pvk" class="btn">Открыть</a></div>
+        <div class="card"><h3>Эксперты</h3><p>Список экспертов (студенты), выбор активного эксперта.</p><a data-link href="#experts" class="btn">Открыть</a></div>
+        <div class="card"><h3>Профессии</h3><p>Три и более профессий с описаниями и управлением.</p><a data-link href="#professions" class="btn">Открыть</a></div>
+      </div>
+    </section>
+    <section id="pvk" data-section hidden>
+      <h2>Профессионально важные качества</h2>
+      <div id="pvk-list" class="cards"></div>
+    </section>
+    <section id="experts" data-section hidden>
+      <h2>Эксперты</h2>
+      <div class="grid-two">
+        <form id="add-expert" class="card form">
+          <label>ФИО<input id="ex-name" required></label>
+          <label>Email<input id="ex-email" type="email" required></label>
+          <button class="btn" type="submit">Добавить эксперта</button>
+        </form>
+        <div class="card">
+          <h3>Текущий эксперт</h3>
+          <select id="current-expert"></select>
+          <p class="muted">Этот эксперт будет использоваться на вкладке «Оценка».</p>
+        </div>
+      </div>
+      <div id="experts-list"></div>
+    </section>
+    <section id="professions" data-section hidden>
+      <h2>Профессии</h2>
+      <div class="grid-two">
+        <form id="add-prof" class="card form">
+          <label>Название<input id="pr-title" required></label>
+          <label>Описание<textarea id="pr-desc" rows="3" required></textarea></label>
+          <button class="btn" type="submit">Добавить профессию</button>
+        </form>
+        <div class="card">
+          <h3>Подсказка</h3>
+          <p>Создайте минимум три профессии для подгруппы.</p>
+        </div>
+      </div>
+      <div id="prof-list" class="cards"></div>
+    </section>
+    <section id="evaluate" data-section hidden>
+      <h2>Оценка ПВК по профессии</h2>
+      <div class="grid-two">
+        <div class="card">
+          <h3>Выбор</h3>
+          <label>Эксперт<select id="eval-expert"></select></label>
+          <label>Профессия<select id="eval-prof"></select></label>
+          <p class="muted">Выберите 5–10 ПВК и задайте значимость 1–10.</p>
+        </div>
+        <div class="card">
+          <h3>Панель</h3>
+          <button id="save-eval" class="btn">Сохранить оценку</button>
+          <span id="eval-status" class="muted"></span>
+        </div>
+      </div>
+      <div id="eval-pvk" class="pvk-grid"></div>
+    </section>
+    <section id="results" data-section hidden>
+      <h2>Результаты и согласованность</h2>
+      <label>Профессия<select id="res-prof"></select></label>
+      <div id="res-summary" class="cards"></div>
+      <h3>Согласованность экспертов</h3>
+      <div id="res-experts"></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© ЛР2 ПВК</div>
+      <div><a href="report.html">Отчет</a></div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
+
