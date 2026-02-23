@@ -1,1 +1,17 @@
-
+[
+  {"id":"analytical","title":"Аналитическое мышление"},
+  {"id":"attention","title":"Внимание к деталям"},
+  {"id":"communication","title":"Коммуникабельность"},
+  {"id":"teamwork","title":"Работа в команде"},
+  {"id":"stress","title":"Стрессоустойчивость"},
+  {"id":"learning","title":"Обучаемость"},
+  {"id":"responsibility","title":"Ответственность"},
+  {"id":"creativity","title":"Креативность"},
+  {"id":"problemsolving","title":"Решение проблем"},
+  {"id":"algthinking","title":"Алгоритмическое мышление"},
+  {"id":"systemthinking","title":"Системное мышление"},
+  {"id":"timemanagement","title":"Тайм-менеджмент"},
+  {"id":"selforganization","title":"Самоорганизация"},
+  {"id":"empathy","title":"Эмпатия"},
+  {"id":"initiative","title":"Инициативность"}
+]
